@@ -1,10 +1,10 @@
 # My semester project
 
-**Project title:**
+**Project title:** Little Library 
 
-**Story profile:** `campus`, `greenhouse` or `library`
+**Story profile:** `library`
 
-**Who uses it, and for what?** Two or three sentences are enough.
+**Who uses it, and for what?** Service for managing a small collection of board games. Users can borrow and return games, and view the current collection.
 
 **One example item:** Give its `name`, allowed `status` and `category`. The service generates its `id`.
 
